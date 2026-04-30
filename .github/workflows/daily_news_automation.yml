@@ -1,0 +1,6 @@
+# .github/workflows/daily_news_automation.yml
+name: Daily Tech News Video Upload
+on:
+  schedule:
+    - cron: '30 0 * * *' # 每天 UTC 00:30 觸發
+  workflow_dispatch: # 允許手動觸發測試
